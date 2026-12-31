@@ -1,0 +1,1201 @@
+ticket_id,created,department,category,priority,hours_to_resolve,sla_hours
+1,2026-11-30,Logistics,Access / Login,Low,0.8,96
+2,2026-09-17,Sales,Software bug,Medium,5.3,48
+3,2026-02-16,Sales,Access / Login,Low,6.1,96
+4,2026-04-25,Logistics,New feature,Low,100.9,96
+5,2026-07-23,Finance,New feature,Medium,4.2,48
+6,2026-05-29,Logistics,Software bug,High,7.0,24
+7,2026-12-16,Logistics,Software bug,Low,6.1,96
+8,2026-02-19,Sales,Training,Low,11.6,96
+9,2026-09-12,HR,Training,Medium,11.9,48
+10,2026-08-21,Finance,Hardware,Medium,14.0,48
+11,2026-05-05,Production,Hardware,Medium,3.1,48
+12,2026-08-18,Sales,Access / Login,High,1.5,24
+13,2026-06-25,HR,Software bug,Medium,3.8,48
+14,2026-02-09,Logistics,Access / Login,High,4.8,24
+15,2026-06-24,Logistics,Hardware,High,21.9,24
+16,2026-02-05,Production,Access / Login,Medium,9.7,48
+17,2026-02-01,Production,Access / Login,Medium,7.1,48
+18,2026-08-17,HR,Training,High,2.5,24
+19,2026-08-25,Logistics,New feature,Low,44.8,96
+20,2026-05-28,Finance,Software bug,Low,4.4,96
+21,2026-09-12,HR,Access / Login,High,0.8,24
+22,2026-03-12,Logistics,Access / Login,Low,12.5,96
+23,2026-07-03,HR,Software bug,Medium,23.5,48
+24,2026-04-01,Finance,New feature,Low,17.0,96
+25,2026-04-04,Sales,Software bug,High,4.2,24
+26,2026-11-09,Finance,Software bug,Medium,17.2,48
+27,2026-11-13,Sales,Training,Medium,11.1,48
+28,2026-12-15,HR,Access / Login,High,5.3,24
+29,2026-09-04,Sales,Access / Login,Low,7.5,96
+30,2026-08-14,Production,Software bug,High,2.6,24
+31,2026-10-18,Sales,Training,Low,2.8,96
+32,2026-02-06,Logistics,New feature,Medium,149.8,48
+33,2026-06-27,HR,Access / Login,Medium,5.1,48
+34,2026-08-27,Production,Software bug,High,8.4,24
+35,2026-06-25,HR,Software bug,Low,38.3,96
+36,2026-01-12,Logistics,New feature,Low,23.7,96
+37,2026-01-14,Production,Access / Login,Medium,7.6,48
+38,2026-12-23,Logistics,New feature,High,81.2,24
+39,2026-04-25,Logistics,Access / Login,Low,5.8,96
+40,2026-04-10,HR,Access / Login,Low,12.0,96
+41,2026-09-23,Sales,Hardware,Low,29.0,96
+42,2026-08-30,Logistics,New feature,Medium,22.1,48
+43,2026-06-28,Production,New feature,Medium,223.8,48
+44,2026-08-29,Finance,Software bug,Low,6.6,96
+45,2026-11-09,HR,Access / Login,High,6.0,24
+46,2026-11-26,Sales,New feature,Low,9.4,96
+47,2026-04-13,Finance,New feature,Medium,47.3,48
+48,2026-02-14,HR,Access / Login,Medium,8.6,48
+49,2026-02-13,Finance,Access / Login,Medium,7.0,48
+50,2026-10-30,Finance,New feature,Low,237.6,96
+51,2026-08-31,Production,Training,Medium,11.2,48
+52,2026-01-11,Sales,Software bug,Medium,0.8,48
+53,2026-08-11,Finance,Access / Login,High,13.4,24
+54,2026-05-09,Logistics,New feature,Low,24.6,96
+55,2026-05-13,Finance,Software bug,Medium,16.2,48
+56,2026-08-23,Logistics,Software bug,Medium,22.2,48
+57,2026-09-14,Finance,Access / Login,High,0.9,24
+58,2026-08-14,Logistics,Access / Login,Low,11.0,96
+59,2026-03-30,Logistics,Software bug,Medium,3.6,48
+60,2026-06-16,Logistics,Hardware,Medium,34.9,48
+61,2026-02-24,Sales,Training,Medium,22.0,48
+62,2026-02-20,Logistics,Software bug,Low,20.3,96
+63,2026-02-02,Logistics,Software bug,High,7.5,24
+64,2026-04-13,HR,New feature,Medium,85.5,48
+65,2026-09-17,Logistics,Access / Login,High,9.0,24
+66,2026-05-13,Finance,New feature,High,111.1,24
+67,2026-03-04,Production,New feature,Low,50.7,96
+68,2026-02-07,Production,Software bug,Low,7.2,96
+69,2026-03-21,Production,Hardware,High,51.0,24
+70,2026-08-28,Sales,Software bug,High,3.5,24
+71,2026-12-08,Finance,Access / Login,Medium,9.4,48
+72,2026-07-26,Finance,Hardware,High,8.0,24
+73,2026-07-07,Logistics,Access / Login,Low,0.6,96
+74,2026-07-16,Logistics,Access / Login,Medium,2.5,48
+75,2026-02-27,Finance,Software bug,High,51.0,24
+76,2026-05-16,Finance,New feature,Low,32.5,96
+77,2026-08-05,Production,Software bug,Low,53.5,96
+78,2026-09-21,Production,Access / Login,Medium,4.7,48
+79,2026-12-19,Sales,Software bug,Low,6.2,96
+80,2026-02-15,Sales,Software bug,Low,45.8,96
+81,2026-05-16,HR,Training,Low,28.3,96
+82,2026-08-02,Production,Software bug,High,31.9,24
+83,2026-12-30,Sales,Training,Low,4.3,96
+84,2026-04-03,Production,New feature,Low,23.2,96
+85,2026-04-16,Logistics,Training,Medium,3.9,48
+86,2026-01-10,Sales,Training,Low,73.3,96
+87,2026-10-10,Logistics,Software bug,Medium,76.9,48
+88,2026-02-24,HR,Access / Login,High,3.7,24
+89,2026-07-21,Production,Training,Medium,35.7,48
+90,2026-06-25,Finance,Training,High,1.8,24
+91,2026-01-28,Sales,Access / Login,Low,13.2,96
+92,2026-05-11,Sales,Software bug,Medium,11.8,48
+93,2026-09-17,Production,Software bug,High,13.8,24
+94,2026-01-24,Finance,Training,Medium,6.7,48
+95,2026-07-06,Logistics,Software bug,Low,91.9,96
+96,2026-06-08,Finance,Access / Login,Low,2.2,96
+97,2026-09-01,Finance,Software bug,Low,9.7,96
+98,2026-02-16,Sales,Software bug,Medium,6.6,48
+99,2026-07-21,Production,Software bug,Medium,1.0,48
+100,2026-09-28,Finance,Training,Low,27.4,96
+101,2026-11-02,Production,Training,Medium,5.4,48
+102,2026-05-26,Finance,Hardware,Medium,39.1,48
+103,2026-09-20,Logistics,Software bug,High,12.3,24
+104,2026-09-16,Sales,Software bug,Medium,17.3,48
+105,2026-12-31,Finance,New feature,Medium,83.2,48
+106,2026-11-23,Sales,Software bug,Low,13.0,96
+107,2026-01-26,Logistics,Access / Login,Medium,5.4,48
+108,2026-01-02,Sales,Training,Medium,6.6,48
+109,2026-10-02,Logistics,Hardware,Medium,3.4,48
+110,2026-05-10,Production,Software bug,Medium,33.6,48
+111,2026-04-29,HR,Software bug,Medium,27.4,48
+112,2026-09-03,Production,Access / Login,Low,17.4,96
+113,2026-11-26,Logistics,Hardware,Medium,7.1,48
+114,2026-12-21,Logistics,Software bug,Low,10.7,96
+115,2026-09-06,Sales,Software bug,Medium,6.8,48
+116,2026-05-29,Production,Training,Medium,12.8,48
+117,2026-03-02,Logistics,Access / Login,Medium,25.5,48
+118,2026-08-31,HR,Software bug,High,0.7,24
+119,2026-08-19,HR,Software bug,Medium,102.7,48
+120,2026-04-18,Sales,Software bug,High,1.4,24
+121,2026-07-04,Logistics,Software bug,Medium,3.3,48
+122,2026-07-06,HR,Software bug,Low,7.9,96
+123,2026-09-09,HR,Access / Login,Low,8.5,96
+124,2026-06-26,Sales,Access / Login,Low,3.8,96
+125,2026-06-23,Sales,New feature,Low,184.7,96
+126,2026-01-07,Production,New feature,Low,234.2,96
+127,2026-07-19,Logistics,Software bug,Low,188.6,96
+128,2026-05-21,Production,Software bug,High,23.6,24
+129,2026-05-27,Finance,Software bug,High,12.6,24
+130,2026-09-19,Production,Software bug,Low,11.1,96
+131,2026-01-15,HR,Hardware,Medium,50.6,48
+132,2026-10-09,Sales,New feature,High,10.3,24
+133,2026-08-19,Finance,Software bug,Medium,19.6,48
+134,2026-01-26,Logistics,Training,Low,34.5,96
+135,2026-06-25,Production,Software bug,Medium,7.1,48
+136,2026-05-14,Finance,Hardware,High,9.9,24
+137,2026-07-21,Finance,Access / Login,Medium,1.1,48
+138,2026-09-12,HR,Software bug,Medium,16.5,48
+139,2026-08-19,Logistics,New feature,High,24.6,24
+140,2026-06-25,Production,Software bug,Low,23.2,96
+141,2026-10-19,Sales,Software bug,Low,6.8,96
+142,2026-07-31,Finance,Hardware,Medium,41.6,48
+143,2026-02-01,Logistics,Access / Login,Low,5.3,96
+144,2026-09-15,Finance,New feature,Low,76.4,96
+145,2026-07-16,HR,Software bug,High,6.6,24
+146,2026-01-12,HR,Access / Login,Low,1.5,96
+147,2026-08-31,HR,Hardware,High,62.6,24
+148,2026-09-28,HR,Software bug,Low,54.7,96
+149,2026-03-21,Sales,Software bug,Low,5.1,96
+150,2026-11-28,HR,New feature,Medium,135.4,48
+151,2026-01-01,Finance,Software bug,Medium,31.0,48
+152,2026-06-05,Production,Training,Low,46.4,96
+153,2026-02-27,Production,Access / Login,Medium,1.0,48
+154,2026-07-18,Logistics,Access / Login,Medium,2.0,48
+155,2026-08-24,Production,Software bug,Medium,7.0,48
+156,2026-09-01,Logistics,Training,High,5.0,24
+157,2026-12-27,Sales,Software bug,High,13.1,24
+158,2026-12-12,Sales,Software bug,Medium,21.3,48
+159,2026-07-09,Sales,Software bug,Medium,5.6,48
+160,2026-07-05,Finance,Training,Medium,12.0,48
+161,2026-09-16,HR,Software bug,Low,2.5,96
+162,2026-04-10,Finance,New feature,Low,27.0,96
+163,2026-02-25,HR,Software bug,High,36.9,24
+164,2026-09-06,Sales,Training,High,3.7,24
+165,2026-07-21,Sales,New feature,Low,6.1,96
+166,2026-01-27,Finance,New feature,Low,125.2,96
+167,2026-06-10,Sales,Access / Login,High,4.5,24
+168,2026-04-05,Logistics,New feature,Low,107.0,96
+169,2026-12-07,Production,Hardware,Low,54.8,96
+170,2026-02-25,Production,New feature,Medium,0.7,48
+171,2026-03-05,Finance,Software bug,Medium,17.0,48
+172,2026-06-08,HR,Access / Login,Medium,9.1,48
+173,2026-04-11,HR,Software bug,Medium,9.8,48
+174,2026-08-31,HR,Software bug,Low,1.4,96
+175,2026-07-27,Sales,Software bug,Medium,1.3,48
+176,2026-02-01,Sales,Access / Login,High,1.4,24
+177,2026-05-20,Logistics,New feature,Low,41.6,96
+178,2026-12-20,Production,Software bug,Medium,8.1,48
+179,2026-11-01,Sales,Software bug,Medium,50.1,48
+180,2026-09-01,HR,Software bug,Low,35.7,96
+181,2026-05-09,HR,New feature,Low,247.3,96
+182,2026-01-05,Production,Software bug,Medium,32.9,48
+183,2026-11-07,Production,New feature,Medium,19.9,48
+184,2026-11-02,Finance,Access / Login,Medium,0.9,48
+185,2026-07-28,Sales,Access / Login,Low,1.0,96
+186,2026-03-24,Sales,Access / Login,Medium,20.1,48
+187,2026-02-13,HR,New feature,Low,24.0,96
+188,2026-08-17,Finance,Access / Login,Medium,1.5,48
+189,2026-12-12,Logistics,Access / Login,Medium,1.8,48
+190,2026-03-04,Production,New feature,Medium,109.4,48
+191,2026-07-10,Production,Software bug,Medium,6.4,48
+192,2026-05-06,Production,Software bug,Low,8.0,96
+193,2026-06-17,Production,New feature,Medium,5.3,48
+194,2026-04-29,Sales,New feature,Medium,76.0,48
+195,2026-02-22,Finance,Training,High,0.5,24
+196,2026-01-21,Finance,New feature,High,91.0,24
+197,2026-10-26,Sales,Software bug,Low,6.5,96
+198,2026-08-18,Sales,Access / Login,High,3.3,24
+199,2026-11-14,Sales,Software bug,Medium,9.1,48
+200,2026-04-15,Sales,Access / Login,Low,63.3,96
+201,2026-04-15,Production,Training,Medium,17.4,48
+202,2026-11-14,Finance,Access / Login,Low,3.1,96
+203,2026-09-05,Sales,Software bug,Medium,1.8,48
+204,2026-03-21,Sales,Hardware,Medium,31.1,48
+205,2026-05-19,Production,Training,Low,7.9,96
+206,2026-01-27,Logistics,Training,Medium,4.2,48
+207,2026-01-10,Production,New feature,Medium,144.3,48
+208,2026-07-27,Sales,Training,Low,3.7,96
+209,2026-02-28,HR,Access / Login,Low,12.5,96
+210,2026-03-25,Sales,Training,Low,2.4,96
+211,2026-07-23,Logistics,Training,Medium,1.4,48
+212,2026-03-29,Production,New feature,Medium,11.9,48
+213,2026-02-04,HR,Software bug,Low,3.7,96
+214,2026-04-12,Sales,Hardware,Medium,11.3,48
+215,2026-01-28,HR,New feature,Medium,67.9,48
+216,2026-12-19,Finance,Software bug,Medium,35.3,48
+217,2026-11-14,Finance,Training,High,3.6,24
+218,2026-04-22,Logistics,New feature,Low,4.8,96
+219,2026-03-18,Finance,Software bug,Low,8.4,96
+220,2026-12-11,Production,Software bug,Medium,1.3,48
+221,2026-10-09,Production,Software bug,Medium,38.3,48
+222,2026-05-08,Production,Training,Low,8.3,96
+223,2026-01-12,HR,Access / Login,Medium,0.5,48
+224,2026-11-13,HR,Access / Login,Medium,8.1,48
+225,2026-07-24,Finance,New feature,High,5.4,24
+226,2026-08-15,Sales,Access / Login,Low,5.4,96
+227,2026-06-10,Logistics,Software bug,Low,42.6,96
+228,2026-07-13,Finance,Software bug,Medium,21.7,48
+229,2026-11-11,Sales,Software bug,Low,37.4,96
+230,2026-09-09,Finance,Software bug,High,4.6,24
+231,2026-04-24,Production,Training,Medium,1.2,48
+232,2026-06-15,Production,Training,Low,32.3,96
+233,2026-05-11,HR,New feature,Medium,50.7,48
+234,2026-09-17,Production,Software bug,Low,8.1,96
+235,2026-03-24,Production,Software bug,Low,28.8,96
+236,2026-03-28,Production,Training,High,9.9,24
+237,2026-11-22,HR,Software bug,Medium,39.6,48
+238,2026-02-23,Logistics,Training,Medium,3.4,48
+239,2026-07-10,Production,Training,Low,4.8,96
+240,2026-02-11,Finance,Training,Low,8.7,96
+241,2026-06-01,Production,Training,High,10.8,24
+242,2026-10-27,Production,Access / Login,High,8.4,24
+243,2026-04-24,Logistics,Hardware,Medium,5.4,48
+244,2026-07-06,Finance,Training,Medium,23.1,48
+245,2026-01-24,Sales,Access / Login,Medium,0.6,48
+246,2026-09-25,Finance,Training,Low,6.7,96
+247,2026-03-10,Logistics,Access / Login,Low,2.1,96
+248,2026-01-08,Finance,New feature,Low,278.5,96
+249,2026-02-02,Production,Hardware,Medium,31.0,48
+250,2026-01-06,Logistics,Access / Login,Low,0.9,96
+251,2026-10-24,Logistics,New feature,Medium,42.7,48
+252,2026-01-01,Logistics,Hardware,Low,2.4,96
+253,2026-03-23,Sales,Software bug,Low,2.2,96
+254,2026-04-11,Finance,Software bug,Medium,3.6,48
+255,2026-11-28,Logistics,Access / Login,Medium,5.6,48
+256,2026-06-03,HR,Software bug,Low,28.0,96
+257,2026-08-12,HR,Hardware,Low,57.9,96
+258,2026-03-31,Sales,Software bug,Medium,5.6,48
+259,2026-03-05,Production,Software bug,Medium,8.7,48
+260,2026-10-11,Logistics,Hardware,Low,48.3,96
+261,2026-04-22,Logistics,New feature,Low,9.5,96
+262,2026-05-01,Finance,Software bug,Low,52.1,96
+263,2026-06-17,HR,New feature,Medium,15.8,48
+264,2026-11-19,Logistics,Access / Login,Low,18.3,96
+265,2026-12-24,Sales,Access / Login,High,0.5,24
+266,2026-10-20,Finance,Access / Login,Medium,11.3,48
+267,2026-10-17,Finance,Access / Login,Medium,12.6,48
+268,2026-11-15,Production,Software bug,Low,74.5,96
+269,2026-01-16,Sales,New feature,Medium,3.6,48
+270,2026-02-03,Production,Training,Medium,19.9,48
+271,2026-10-01,Sales,Software bug,High,27.1,24
+272,2026-12-31,Sales,New feature,Medium,208.5,48
+273,2026-01-18,Sales,Software bug,Low,1.5,96
+274,2026-05-28,Finance,New feature,Medium,47.2,48
+275,2026-04-15,Production,Software bug,Medium,7.5,48
+276,2026-05-12,Sales,Access / Login,Low,19.1,96
+277,2026-06-14,Logistics,Hardware,Low,62.1,96
+278,2026-11-13,HR,Access / Login,High,4.6,24
+279,2026-02-20,Sales,Software bug,Medium,9.0,48
+280,2026-02-16,Production,Access / Login,Low,6.5,96
+281,2026-04-14,Sales,Software bug,Low,10.0,96
+282,2026-09-09,Finance,Software bug,Medium,24.3,48
+283,2026-09-21,Finance,New feature,Medium,22.2,48
+284,2026-12-25,Finance,Software bug,Low,7.9,96
+285,2026-02-11,Logistics,Software bug,Medium,14.0,48
+286,2026-07-02,HR,Hardware,Medium,3.5,48
+287,2026-08-05,Sales,New feature,Medium,158.4,48
+288,2026-08-08,Logistics,Access / Login,Low,16.7,96
+289,2026-11-19,HR,Software bug,High,3.7,24
+290,2026-12-19,Sales,Software bug,Medium,28.5,48
+291,2026-03-21,HR,Access / Login,Low,14.7,96
+292,2026-03-28,Production,Training,Medium,6.7,48
+293,2026-08-25,Finance,Training,Low,14.9,96
+294,2026-12-27,Logistics,Access / Login,Low,12.8,96
+295,2026-05-07,Logistics,Software bug,Low,36.5,96
+296,2026-06-17,Production,Access / Login,Low,22.3,96
+297,2026-02-22,Sales,New feature,Medium,13.4,48
+298,2026-03-17,Production,Software bug,Low,44.9,96
+299,2026-11-23,Production,Access / Login,Low,17.5,96
+300,2026-01-18,HR,Software bug,Low,0.9,96
+301,2026-11-20,Sales,Training,Medium,4.0,48
+302,2026-07-27,Finance,Software bug,Medium,0.6,48
+303,2026-10-21,HR,New feature,Medium,64.2,48
+304,2026-12-01,Logistics,New feature,Medium,153.2,48
+305,2026-11-25,HR,New feature,Medium,10.0,48
+306,2026-02-20,Finance,Access / Login,Medium,11.8,48
+307,2026-11-19,HR,Hardware,Medium,5.6,48
+308,2026-07-29,Finance,Access / Login,Low,5.6,96
+309,2026-01-06,HR,New feature,Low,50.1,96
+310,2026-05-09,Finance,New feature,Low,79.5,96
+311,2026-04-13,Sales,Hardware,High,13.7,24
+312,2026-04-15,Logistics,New feature,Medium,91.5,48
+313,2026-07-09,HR,Software bug,Medium,15.2,48
+314,2026-12-17,Logistics,Hardware,Medium,6.6,48
+315,2026-11-11,Sales,Hardware,Low,18.9,96
+316,2026-02-01,HR,Software bug,Low,0.9,96
+317,2026-12-12,Production,New feature,Medium,31.8,48
+318,2026-07-25,Logistics,Software bug,Low,79.2,96
+319,2026-07-20,Finance,New feature,High,27.3,24
+320,2026-11-21,Logistics,Software bug,Medium,4.8,48
+321,2026-03-16,HR,Hardware,High,8.3,24
+322,2026-10-08,HR,Access / Login,Low,7.8,96
+323,2026-05-17,Production,Access / Login,High,4.2,24
+324,2026-09-04,Production,New feature,Medium,0.7,48
+325,2026-06-14,HR,Access / Login,Medium,3.8,48
+326,2026-07-05,Production,Training,Low,2.8,96
+327,2026-10-17,Finance,New feature,Low,238.6,96
+328,2026-10-26,Sales,Access / Login,Low,0.6,96
+329,2026-05-31,Sales,Software bug,Low,8.6,96
+330,2026-04-06,Production,Training,High,9.5,24
+331,2026-07-26,Finance,Hardware,Low,66.4,96
+332,2026-02-16,Logistics,Training,Medium,11.5,48
+333,2026-04-12,Finance,Hardware,High,12.8,24
+334,2026-08-13,Sales,Access / Login,Medium,6.1,48
+335,2026-04-30,HR,Training,Low,25.1,96
+336,2026-08-28,HR,Access / Login,Low,17.0,96
+337,2026-11-03,Sales,Software bug,Low,56.1,96
+338,2026-12-23,Production,Software bug,Low,23.7,96
+339,2026-08-03,Sales,New feature,Low,999.6,96
+340,2026-11-28,Logistics,Software bug,Low,1.3,96
+341,2026-06-19,Sales,Software bug,Medium,33.6,48
+342,2026-03-15,HR,Access / Login,Medium,0.7,48
+343,2026-12-04,HR,Training,Low,6.9,96
+344,2026-04-18,Production,Hardware,Medium,10.5,48
+345,2026-05-29,HR,Access / Login,Medium,2.2,48
+346,2026-05-20,Production,Access / Login,Medium,10.8,48
+347,2026-03-02,Production,New feature,Medium,29.4,48
+348,2026-11-22,Sales,Hardware,Low,4.3,96
+349,2026-07-27,Sales,Access / Login,Medium,4.4,48
+350,2026-01-24,HR,Access / Login,Low,2.0,96
+351,2026-09-14,Logistics,Training,Medium,24.6,48
+352,2026-12-11,Logistics,Access / Login,Low,8.8,96
+353,2026-01-21,HR,New feature,Low,111.3,96
+354,2026-12-06,Sales,Training,Low,3.3,96
+355,2026-12-02,Finance,Access / Login,Low,0.6,96
+356,2026-05-13,Finance,Hardware,Medium,60.0,48
+357,2026-08-09,Logistics,Access / Login,Low,6.3,96
+358,2026-10-18,Sales,New feature,Low,74.9,96
+359,2026-12-23,HR,Hardware,Medium,75.8,48
+360,2026-11-01,Finance,Software bug,Medium,18.4,48
+361,2026-02-22,HR,Access / Login,Medium,0.9,48
+362,2026-01-08,Sales,Software bug,Low,16.1,96
+363,2026-02-15,Sales,Training,Low,3.9,96
+364,2026-10-19,Finance,Software bug,Low,8.3,96
+365,2026-12-22,Sales,New feature,Low,195.5,96
+366,2026-09-13,Production,Software bug,Medium,12.8,48
+367,2026-01-17,Sales,New feature,Low,1.7,96
+368,2026-11-13,Production,New feature,Medium,6.5,48
+369,2026-09-07,Production,Access / Login,Medium,5.2,48
+370,2026-08-13,Finance,Access / Login,Medium,3.7,48
+371,2026-07-05,Finance,Software bug,Medium,62.0,48
+372,2026-07-17,HR,Training,Medium,15.6,48
+373,2026-10-18,Production,New feature,Medium,29.8,48
+374,2026-12-27,Logistics,Software bug,High,19.9,24
+375,2026-01-08,Logistics,Access / Login,Medium,9.4,48
+376,2026-05-07,HR,New feature,Medium,34.5,48
+377,2026-08-20,Sales,Training,High,2.5,24
+378,2026-03-22,Sales,Access / Login,Low,6.7,96
+379,2026-10-20,Logistics,Software bug,Low,5.0,96
+380,2026-06-27,Logistics,Training,High,5.1,24
+381,2026-04-13,Finance,Training,Medium,16.0,48
+382,2026-07-22,Finance,Access / Login,Low,4.9,96
+383,2026-01-05,HR,New feature,Medium,113.4,48
+384,2026-07-01,Finance,Access / Login,Medium,7.9,48
+385,2026-05-13,Logistics,Access / Login,Medium,11.3,48
+386,2026-04-14,Finance,Access / Login,Medium,1.5,48
+387,2026-05-29,Logistics,Software bug,High,5.9,24
+388,2026-03-18,HR,Access / Login,Medium,1.9,48
+389,2026-11-20,Sales,Access / Login,Low,4.9,96
+390,2026-06-26,Logistics,Software bug,Medium,7.1,48
+391,2026-10-17,Logistics,Software bug,Low,19.2,96
+392,2026-05-24,HR,Software bug,High,7.2,24
+393,2026-03-09,Sales,Hardware,High,5.8,24
+394,2026-07-13,Sales,Access / Login,High,0.8,24
+395,2026-12-28,Sales,Software bug,Low,17.7,96
+396,2026-03-03,Sales,New feature,Medium,88.7,48
+397,2026-11-25,Logistics,Software bug,Medium,2.4,48
+398,2026-03-23,Finance,Access / Login,Medium,2.8,48
+399,2026-01-20,Production,New feature,Low,287.0,96
+400,2026-01-15,Sales,Software bug,Medium,36.8,48
+401,2026-11-28,HR,Software bug,Medium,29.2,48
+402,2026-01-03,Production,Software bug,Low,79.0,96
+403,2026-12-01,Production,Training,Medium,1.6,48
+404,2026-07-11,Finance,Access / Login,Low,5.1,96
+405,2026-12-13,HR,Access / Login,High,7.2,24
+406,2026-01-19,Finance,Hardware,Low,7.7,96
+407,2026-07-11,Finance,Software bug,Medium,44.4,48
+408,2026-07-17,Sales,Hardware,High,33.7,24
+409,2026-04-30,Production,Access / Login,Low,5.0,96
+410,2026-01-30,HR,Software bug,Low,6.1,96
+411,2026-03-18,HR,Training,Low,4.8,96
+412,2026-10-20,Production,Software bug,Low,51.7,96
+413,2026-02-25,HR,Hardware,Low,16.6,96
+414,2026-01-30,Finance,Software bug,High,12.5,24
+415,2026-03-03,Finance,Training,High,2.3,24
+416,2026-05-14,Finance,New feature,Medium,451.1,48
+417,2026-03-25,Production,Software bug,Low,2.2,96
+418,2026-08-15,Production,Software bug,Medium,33.4,48
+419,2026-09-27,Production,Access / Login,Medium,2.2,48
+420,2026-04-22,Finance,Access / Login,High,1.5,24
+421,2026-04-28,Finance,Software bug,Low,35.3,96
+422,2026-11-08,Production,Training,High,8.4,24
+423,2026-12-09,Finance,Software bug,Low,34.9,96
+424,2026-02-03,Logistics,Training,Low,17.0,96
+425,2026-01-29,Production,Access / Login,Medium,4.2,48
+426,2026-09-10,HR,Access / Login,High,0.8,24
+427,2026-12-07,Finance,New feature,Medium,22.8,48
+428,2026-01-19,Production,Training,High,1.6,24
+429,2026-07-02,HR,Training,High,4.9,24
+430,2026-07-02,Production,New feature,Low,126.9,96
+431,2026-10-23,Sales,Hardware,High,25.5,24
+432,2026-09-11,Sales,Software bug,Low,17.1,96
+433,2026-01-11,Sales,Access / Login,Medium,1.9,48
+434,2026-02-22,Logistics,Software bug,Low,11.0,96
+435,2026-02-19,Finance,Hardware,Low,110.0,96
+436,2026-11-23,Logistics,Software bug,High,10.8,24
+437,2026-06-29,Finance,Software bug,Medium,41.2,48
+438,2026-09-10,Production,Software bug,Low,25.2,96
+439,2026-03-12,Finance,Software bug,Low,22.3,96
+440,2026-10-21,HR,New feature,Low,63.0,96
+441,2026-11-22,HR,Software bug,High,6.4,24
+442,2026-01-19,Sales,Training,Medium,5.5,48
+443,2026-05-04,HR,Hardware,Low,77.1,96
+444,2026-06-14,Logistics,New feature,Medium,122.0,48
+445,2026-12-15,Finance,Software bug,Medium,55.0,48
+446,2026-01-06,Logistics,New feature,Medium,33.1,48
+447,2026-04-13,Sales,Software bug,Low,20.2,96
+448,2026-07-23,HR,Software bug,Medium,30.5,48
+449,2026-01-21,Logistics,Training,High,0.7,24
+450,2026-05-20,Sales,Software bug,Medium,20.3,48
+451,2026-09-24,Finance,Training,Low,0.7,96
+452,2026-06-06,Finance,New feature,Low,43.5,96
+453,2026-09-21,Sales,Software bug,Medium,46.8,48
+454,2026-03-17,Logistics,Access / Login,Medium,3.4,48
+455,2026-07-28,Production,Software bug,Low,24.6,96
+456,2026-10-07,HR,Software bug,Low,10.0,96
+457,2026-11-29,Logistics,Training,Medium,5.4,48
+458,2026-10-08,HR,Hardware,Medium,11.4,48
+459,2026-05-05,Finance,Access / Login,Low,3.3,96
+460,2026-10-27,Production,Access / Login,Low,4.0,96
+461,2026-06-15,HR,Software bug,High,10.3,24
+462,2026-04-21,Sales,Software bug,High,4.7,24
+463,2026-06-28,Sales,Software bug,Low,16.7,96
+464,2026-07-01,Sales,Access / Login,High,4.5,24
+465,2026-12-13,Finance,Access / Login,High,4.5,24
+466,2026-03-13,Logistics,Access / Login,Medium,6.1,48
+467,2026-09-23,HR,Training,Low,1.9,96
+468,2026-11-20,Finance,Software bug,Medium,49.7,48
+469,2026-07-30,Logistics,Access / Login,Low,10.7,96
+470,2026-10-20,Production,Software bug,Low,5.0,96
+471,2026-07-14,HR,New feature,Medium,137.9,48
+472,2026-06-30,Logistics,Software bug,Low,14.4,96
+473,2026-01-04,HR,Training,Medium,16.0,48
+474,2026-10-02,Finance,Access / Login,Low,3.0,96
+475,2026-04-29,Production,Access / Login,Low,1.1,96
+476,2026-05-05,Finance,Access / Login,High,10.1,24
+477,2026-01-06,Production,New feature,High,1.6,24
+478,2026-10-02,Logistics,Training,Medium,15.3,48
+479,2026-09-22,HR,Training,Medium,13.5,48
+480,2026-11-01,HR,Access / Login,Low,8.4,96
+481,2026-09-26,HR,New feature,Medium,19.3,48
+482,2026-10-15,Finance,Access / Login,Medium,13.7,48
+483,2026-09-07,Logistics,New feature,High,22.7,24
+484,2026-12-21,Sales,New feature,Medium,54.9,48
+485,2026-02-08,Logistics,Software bug,Low,49.5,96
+486,2026-05-31,Logistics,Software bug,Medium,23.9,48
+487,2026-03-22,Logistics,New feature,Medium,54.0,48
+488,2026-07-31,Logistics,Software bug,High,2.9,24
+489,2026-11-20,Sales,Training,Low,14.7,96
+490,2026-01-02,Logistics,Training,Low,5.6,96
+491,2026-02-20,Sales,Software bug,Low,25.2,96
+492,2026-10-11,Logistics,Software bug,Medium,17.2,48
+493,2026-04-12,Sales,Access / Login,Low,4.2,96
+494,2026-09-18,Sales,Software bug,Medium,2.8,48
+495,2026-09-09,Logistics,Software bug,High,21.3,24
+496,2026-11-29,Logistics,Access / Login,High,0.5,24
+497,2026-07-01,Sales,Access / Login,Medium,2.1,48
+498,2026-10-26,Finance,Software bug,Low,2.3,96
+499,2026-01-28,HR,Access / Login,Low,2.2,96
+500,2026-08-14,Finance,Training,High,0.8,24
+501,2026-10-28,Production,Software bug,Low,54.5,96
+502,2026-08-22,Logistics,Software bug,High,4.8,24
+503,2026-02-04,HR,Software bug,High,3.8,24
+504,2026-07-31,HR,Training,Medium,4.2,48
+505,2026-02-14,Production,Software bug,High,2.8,24
+506,2026-05-29,Production,Access / Login,Low,4.0,96
+507,2026-07-17,Sales,Software bug,Medium,8.7,48
+508,2026-06-29,HR,New feature,Medium,58.6,48
+509,2026-05-02,Production,Software bug,Low,16.5,96
+510,2026-03-21,Finance,Training,Low,4.4,96
+511,2026-03-07,HR,Software bug,Low,23.2,96
+512,2026-03-23,Finance,New feature,High,20.3,24
+513,2026-10-25,HR,Hardware,Low,10.3,96
+514,2026-08-20,Production,Access / Login,Low,8.4,96
+515,2026-07-08,HR,Training,Medium,8.1,48
+516,2026-03-04,Sales,Training,Low,16.4,96
+517,2026-07-17,Logistics,Access / Login,Low,0.7,96
+518,2026-12-30,Finance,Software bug,Low,3.0,96
+519,2026-04-07,Sales,Hardware,Low,46.2,96
+520,2026-09-14,Finance,Software bug,High,17.5,24
+521,2026-04-26,HR,Software bug,Low,10.0,96
+522,2026-08-26,Finance,Software bug,Medium,30.3,48
+523,2026-07-07,Production,New feature,Low,115.2,96
+524,2026-12-27,Finance,New feature,Low,121.6,96
+525,2026-11-18,Production,New feature,Medium,7.9,48
+526,2026-04-23,Sales,Software bug,High,15.5,24
+527,2026-08-09,Production,Access / Login,Medium,1.6,48
+528,2026-10-10,Finance,Software bug,Medium,7.9,48
+529,2026-09-12,Production,Training,Low,18.2,96
+530,2026-10-22,Sales,New feature,Medium,31.4,48
+531,2026-12-02,Sales,Software bug,Medium,7.2,48
+532,2026-12-23,Finance,New feature,Medium,4.0,48
+533,2026-06-13,Production,Training,Low,3.8,96
+534,2026-12-22,Logistics,Hardware,Low,57.7,96
+535,2026-02-16,HR,New feature,Low,43.8,96
+536,2026-09-15,HR,Access / Login,Low,9.9,96
+537,2026-04-16,Logistics,Access / Login,Medium,3.3,48
+538,2026-09-08,Sales,New feature,Medium,103.8,48
+539,2026-10-14,Logistics,New feature,High,13.6,24
+540,2026-05-01,Finance,Software bug,Medium,16.2,48
+541,2026-06-27,Finance,New feature,Low,54.0,96
+542,2026-12-18,HR,Training,Low,17.7,96
+543,2026-09-21,Finance,Software bug,Low,33.4,96
+544,2026-06-03,Finance,New feature,Low,14.9,96
+545,2026-11-19,Logistics,Training,Low,24.2,96
+546,2026-12-13,Logistics,Access / Login,High,3.8,24
+547,2026-07-27,Sales,New feature,High,77.3,24
+548,2026-09-07,Sales,Training,Low,3.7,96
+549,2026-02-26,HR,New feature,Low,122.4,96
+550,2026-08-16,Production,New feature,Low,64.2,96
+551,2026-01-24,HR,Software bug,Medium,0.7,48
+552,2026-10-16,HR,Software bug,Medium,6.6,48
+553,2026-10-06,Production,New feature,Medium,28.5,48
+554,2026-11-18,Production,New feature,Medium,68.9,48
+555,2026-01-15,HR,Training,Low,0.9,96
+556,2026-04-06,Logistics,New feature,Low,330.2,96
+557,2026-03-28,Production,New feature,High,5.2,24
+558,2026-04-05,Production,Hardware,Low,44.3,96
+559,2026-10-10,Production,Access / Login,Low,18.2,96
+560,2026-10-18,HR,Software bug,Low,46.0,96
+561,2026-09-11,Finance,New feature,High,24.3,24
+562,2026-11-17,Finance,New feature,Medium,6.5,48
+563,2026-07-25,Sales,Software bug,Medium,2.4,48
+564,2026-04-22,Sales,New feature,Medium,92.9,48
+565,2026-09-19,Production,Software bug,Medium,11.6,48
+566,2026-12-30,Production,Software bug,Low,15.8,96
+567,2026-04-01,Finance,Software bug,Low,66.1,96
+568,2026-10-16,Logistics,Access / Login,Low,8.4,96
+569,2026-06-15,HR,Software bug,Low,20.9,96
+570,2026-03-21,Logistics,New feature,High,158.8,24
+571,2026-01-31,Production,Training,High,8.2,24
+572,2026-10-20,Production,Training,Low,8.2,96
+573,2026-06-03,Logistics,Access / Login,Medium,10.5,48
+574,2026-04-07,HR,New feature,Low,25.9,96
+575,2026-10-24,Logistics,Training,Low,7.0,96
+576,2026-05-04,HR,New feature,Low,84.4,96
+577,2026-04-14,Sales,Software bug,Low,22.7,96
+578,2026-11-29,Logistics,Software bug,High,1.7,24
+579,2026-04-27,Finance,Training,Medium,8.6,48
+580,2026-09-20,Logistics,Access / Login,Medium,12.5,48
+581,2026-02-07,Finance,Software bug,Medium,32.7,48
+582,2026-02-28,Logistics,New feature,Medium,71.4,48
+583,2026-07-20,Finance,Software bug,High,9.9,24
+584,2026-03-12,Logistics,Training,Medium,5.2,48
+585,2026-07-10,Logistics,Software bug,Low,1.7,96
+586,2026-03-03,HR,New feature,Medium,89.0,48
+587,2026-04-14,Production,New feature,Low,83.9,96
+588,2026-06-24,Sales,Software bug,Medium,33.1,48
+589,2026-07-10,Logistics,New feature,Low,73.1,96
+590,2026-01-23,Production,New feature,Medium,122.6,48
+591,2026-11-05,Finance,Software bug,Medium,2.9,48
+592,2026-08-17,Logistics,Software bug,Low,1.1,96
+593,2026-09-07,Production,Access / Login,Medium,1.1,48
+594,2026-05-29,HR,Software bug,Medium,41.9,48
+595,2026-05-09,Production,New feature,Medium,56.2,48
+596,2026-06-25,HR,New feature,Low,524.7,96
+597,2026-01-19,Logistics,Access / Login,High,0.7,24
+598,2026-07-20,Finance,Hardware,Medium,56.0,48
+599,2026-04-28,Logistics,Training,Medium,21.1,48
+600,2026-09-28,Finance,Access / Login,Low,2.2,96
+601,2026-03-28,HR,Training,Low,24.4,96
+602,2026-07-01,Production,Access / Login,Medium,2.4,48
+603,2026-01-11,Logistics,Training,Low,4.5,96
+604,2026-12-10,HR,Software bug,Low,4.8,96
+605,2026-05-15,Logistics,Software bug,Medium,9.3,48
+606,2026-12-24,Logistics,Access / Login,High,0.6,24
+607,2026-04-13,Logistics,New feature,Low,150.5,96
+608,2026-05-25,Finance,Training,Low,22.6,96
+609,2026-12-15,Production,New feature,High,3.7,24
+610,2026-11-22,Logistics,Hardware,Medium,8.9,48
+611,2026-12-27,Production,Hardware,Low,17.8,96
+612,2026-09-15,Finance,New feature,Medium,33.5,48
+613,2026-03-19,Sales,Hardware,High,3.1,24
+614,2026-07-27,Logistics,New feature,Medium,43.0,48
+615,2026-10-28,Production,Hardware,High,1.7,24
+616,2026-10-20,Production,Hardware,Low,34.2,96
+617,2026-02-10,Production,Software bug,Low,25.1,96
+618,2026-07-02,HR,Training,High,21.7,24
+619,2026-09-06,Finance,Hardware,High,7.4,24
+620,2026-01-12,Production,Software bug,Low,40.3,96
+621,2026-01-25,Finance,Software bug,Low,14.8,96
+622,2026-09-14,Finance,New feature,Low,105.8,96
+623,2026-03-08,Sales,Software bug,Low,26.2,96
+624,2026-10-22,Finance,Software bug,High,5.5,24
+625,2026-11-25,Production,Software bug,Low,58.8,96
+626,2026-06-17,Sales,New feature,Low,204.4,96
+627,2026-12-14,Finance,Training,Medium,16.6,48
+628,2026-01-24,Logistics,Software bug,Medium,2.3,48
+629,2026-11-03,HR,Access / Login,Medium,3.1,48
+630,2026-06-12,Production,New feature,Low,84.2,96
+631,2026-06-18,Sales,Software bug,Medium,3.9,48
+632,2026-02-16,Production,Software bug,Low,12.9,96
+633,2026-10-29,Finance,Access / Login,Medium,10.5,48
+634,2026-06-19,Logistics,Training,Medium,3.1,48
+635,2026-01-17,Production,Software bug,Medium,30.4,48
+636,2026-12-28,Production,Training,Medium,6.5,48
+637,2026-05-21,Sales,Access / Login,Medium,1.2,48
+638,2026-07-05,Finance,Training,Low,2.8,96
+639,2026-01-15,Sales,Access / Login,High,3.4,24
+640,2026-10-12,Production,Software bug,Medium,30.5,48
+641,2026-03-18,Finance,New feature,Low,235.5,96
+642,2026-12-30,HR,Access / Login,Low,2.4,96
+643,2026-07-19,Production,Software bug,High,7.9,24
+644,2026-12-04,Sales,Hardware,Low,56.0,96
+645,2026-12-12,Sales,Hardware,High,36.4,24
+646,2026-07-12,Finance,Software bug,Low,81.7,96
+647,2026-12-30,Finance,Software bug,Low,16.4,96
+648,2026-08-06,Production,Access / Login,Low,7.7,96
+649,2026-10-19,HR,New feature,Medium,113.2,48
+650,2026-05-17,Finance,New feature,High,133.8,24
+651,2026-06-19,Finance,New feature,Low,0.9,96
+652,2026-11-02,Finance,Software bug,Medium,63.4,48
+653,2026-04-18,Production,Training,High,11.9,24
+654,2026-08-13,Finance,Software bug,Medium,4.5,48
+655,2026-01-13,Finance,New feature,Low,165.3,96
+656,2026-06-04,Production,New feature,Low,17.0,96
+657,2026-12-16,HR,Software bug,Low,14.7,96
+658,2026-07-23,Sales,Access / Login,High,6.9,24
+659,2026-11-18,Sales,Training,Low,16.9,96
+660,2026-10-22,Sales,Software bug,Medium,11.8,48
+661,2026-06-12,Sales,Hardware,Low,3.3,96
+662,2026-03-11,Sales,Software bug,Medium,15.4,48
+663,2026-03-17,Logistics,Software bug,Medium,20.6,48
+664,2026-07-01,Sales,Access / Login,Low,13.3,96
+665,2026-04-25,Production,Access / Login,Low,9.7,96
+666,2026-05-18,Sales,Hardware,Low,3.5,96
+667,2026-10-12,Production,Software bug,Low,85.5,96
+668,2026-12-01,Production,Software bug,Medium,12.6,48
+669,2026-05-18,Production,Access / Login,Medium,3.0,48
+670,2026-03-19,HR,Access / Login,Low,3.9,96
+671,2026-11-22,Logistics,New feature,High,0.7,24
+672,2026-12-22,HR,Access / Login,High,3.3,24
+673,2026-12-06,Logistics,New feature,High,5.8,24
+674,2026-01-26,Logistics,Hardware,High,9.9,24
+675,2026-10-09,HR,Access / Login,Medium,6.0,48
+676,2026-11-28,Logistics,New feature,Low,194.1,96
+677,2026-07-14,HR,Access / Login,Medium,1.8,48
+678,2026-09-27,Production,Access / Login,Low,2.7,96
+679,2026-12-07,Logistics,Software bug,Medium,5.6,48
+680,2026-08-31,Production,Hardware,Low,82.4,96
+681,2026-04-24,Sales,Access / Login,Medium,37.7,48
+682,2026-09-26,Finance,New feature,Medium,17.0,48
+683,2026-03-30,HR,Hardware,Low,7.4,96
+684,2026-11-30,Sales,Software bug,High,24.8,24
+685,2026-08-08,Finance,Access / Login,Low,1.4,96
+686,2026-07-06,Logistics,Hardware,Low,19.0,96
+687,2026-02-15,Production,Access / Login,Medium,2.1,48
+688,2026-08-19,Finance,New feature,Medium,73.0,48
+689,2026-12-15,HR,Hardware,Low,6.4,96
+690,2026-07-09,HR,Access / Login,Low,5.7,96
+691,2026-01-01,Sales,Software bug,Medium,17.4,48
+692,2026-10-06,Production,Training,Low,5.0,96
+693,2026-08-13,HR,Software bug,Low,3.2,96
+694,2026-08-05,Production,New feature,Low,320.9,96
+695,2026-01-23,HR,Training,Low,18.2,96
+696,2026-06-01,HR,Access / Login,Medium,18.0,48
+697,2026-06-30,Logistics,Training,High,2.1,24
+698,2026-12-31,Sales,Software bug,Medium,17.9,48
+699,2026-02-06,HR,Training,Low,1.7,96
+700,2026-09-12,Sales,Access / Login,Medium,14.2,48
+701,2026-08-25,HR,Software bug,Medium,24.6,48
+702,2026-02-03,HR,Access / Login,Medium,3.4,48
+703,2026-01-05,Finance,Software bug,Medium,22.7,48
+704,2026-12-15,Production,Access / Login,Low,2.9,96
+705,2026-03-02,Sales,Hardware,Medium,3.3,48
+706,2026-09-12,Finance,Training,Low,1.8,96
+707,2026-12-15,Production,Training,Low,3.6,96
+708,2026-12-20,Logistics,Access / Login,Low,10.1,96
+709,2026-01-26,Finance,Software bug,Medium,41.6,48
+710,2026-01-04,Logistics,Access / Login,Low,1.9,96
+711,2026-06-10,Production,Software bug,Low,14.1,96
+712,2026-08-04,Production,Training,Medium,11.9,48
+713,2026-08-12,Production,Access / Login,High,6.3,24
+714,2026-04-17,Production,Access / Login,Low,5.9,96
+715,2026-12-30,Production,New feature,Medium,63.6,48
+716,2026-08-22,Logistics,New feature,Low,254.3,96
+717,2026-01-05,HR,Training,Medium,8.1,48
+718,2026-01-19,HR,New feature,High,14.3,24
+719,2026-10-31,HR,Software bug,Medium,19.4,48
+720,2026-04-15,HR,New feature,Medium,4.8,48
+721,2026-03-12,Sales,New feature,Low,200.6,96
+722,2026-01-08,Logistics,Hardware,Medium,77.2,48
+723,2026-04-24,Production,Hardware,Low,47.6,96
+724,2026-03-23,Finance,Hardware,Medium,5.2,48
+725,2026-04-14,Sales,Access / Login,Medium,8.2,48
+726,2026-05-12,HR,Access / Login,Medium,6.6,48
+727,2026-01-30,Finance,Training,Low,36.6,96
+728,2026-05-31,Logistics,Software bug,High,17.5,24
+729,2026-03-20,Production,Hardware,Medium,11.6,48
+730,2026-03-19,Finance,Access / Login,High,9.2,24
+731,2026-07-14,Production,Access / Login,Low,1.7,96
+732,2026-02-17,Finance,Software bug,Medium,4.9,48
+733,2026-12-14,Sales,Hardware,Medium,15.9,48
+734,2026-04-18,Logistics,New feature,Low,560.4,96
+735,2026-06-28,HR,Access / Login,Low,0.6,96
+736,2026-04-13,Production,New feature,High,29.1,24
+737,2026-02-15,HR,Training,Medium,2.7,48
+738,2026-04-27,Production,Software bug,High,10.9,24
+739,2026-01-01,Finance,Software bug,Medium,8.9,48
+740,2026-06-20,HR,Training,Low,6.5,96
+741,2026-04-02,Production,Software bug,Medium,2.8,48
+742,2026-08-21,Logistics,Hardware,Medium,3.5,48
+743,2026-07-21,Sales,Software bug,Low,17.8,96
+744,2026-07-31,Finance,Software bug,Medium,21.3,48
+745,2026-02-09,Finance,Access / Login,High,1.9,24
+746,2026-02-16,HR,Access / Login,Medium,2.5,48
+747,2026-02-24,Sales,Access / Login,Low,15.3,96
+748,2026-10-05,HR,Software bug,Low,4.0,96
+749,2026-01-22,Production,Software bug,Medium,14.6,48
+750,2026-10-12,Finance,New feature,Low,23.4,96
+751,2026-10-01,Sales,New feature,Medium,50.7,48
+752,2026-09-08,Logistics,Software bug,High,19.3,24
+753,2026-02-14,Finance,Software bug,Medium,28.2,48
+754,2026-08-06,Logistics,New feature,High,22.1,24
+755,2026-03-03,Logistics,Software bug,Medium,2.3,48
+756,2026-09-20,Sales,Software bug,Low,35.2,96
+757,2026-06-22,Sales,New feature,Low,410.9,96
+758,2026-03-31,Production,Software bug,Medium,34.2,48
+759,2026-10-31,Sales,Software bug,Medium,51.2,48
+760,2026-07-28,Finance,Access / Login,High,0.6,24
+761,2026-03-27,Production,Software bug,Medium,3.8,48
+762,2026-04-23,Sales,Hardware,Low,49.2,96
+763,2026-09-03,Logistics,New feature,Medium,3.3,48
+764,2026-11-05,Finance,Hardware,High,18.7,24
+765,2026-07-07,Sales,New feature,Low,156.2,96
+766,2026-10-26,HR,Training,High,1.6,24
+767,2026-03-11,Production,Training,Medium,3.5,48
+768,2026-12-15,HR,New feature,Medium,64.8,48
+769,2026-09-20,Logistics,Access / Login,Medium,2.3,48
+770,2026-03-01,Production,Access / Login,High,0.7,24
+771,2026-05-03,HR,Hardware,High,4.5,24
+772,2026-10-22,Sales,Training,High,14.8,24
+773,2026-11-17,Production,Access / Login,Medium,6.2,48
+774,2026-02-14,Production,New feature,Medium,19.2,48
+775,2026-08-07,Sales,Training,High,9.9,24
+776,2026-02-26,HR,Access / Login,Medium,11.0,48
+777,2026-08-23,Logistics,Access / Login,Medium,1.3,48
+778,2026-08-27,Production,Software bug,Low,27.5,96
+779,2026-04-06,HR,Access / Login,High,4.1,24
+780,2026-05-04,Sales,Access / Login,Medium,1.1,48
+781,2026-07-19,Finance,Access / Login,High,1.5,24
+782,2026-11-09,HR,Access / Login,Low,15.5,96
+783,2026-09-17,Logistics,Access / Login,Low,11.4,96
+784,2026-03-25,Sales,Software bug,High,6.4,24
+785,2026-05-06,Production,Software bug,Low,17.5,96
+786,2026-10-10,Logistics,Hardware,Medium,40.3,48
+787,2026-05-10,Sales,Training,Low,15.9,96
+788,2026-05-17,Production,Access / Login,Low,22.7,96
+789,2026-12-18,Logistics,Access / Login,Medium,2.9,48
+790,2026-12-02,Production,Hardware,Low,29.5,96
+791,2026-12-16,HR,Training,Low,2.3,96
+792,2026-03-19,HR,Access / Login,Medium,7.0,48
+793,2026-03-12,Production,Software bug,Low,0.7,96
+794,2026-10-23,HR,Software bug,Medium,14.7,48
+795,2026-05-24,Finance,Software bug,Medium,20.2,48
+796,2026-08-04,HR,Software bug,Medium,16.4,48
+797,2026-12-13,HR,Training,High,6.6,24
+798,2026-12-20,Production,New feature,Medium,168.4,48
+799,2026-01-25,Production,Software bug,Medium,32.1,48
+800,2026-02-01,Logistics,New feature,Low,18.3,96
+801,2026-01-28,HR,Software bug,Low,25.3,96
+802,2026-12-22,Production,Hardware,Low,9.2,96
+803,2026-11-14,HR,New feature,Medium,28.4,48
+804,2026-07-05,HR,Access / Login,Medium,3.0,48
+805,2026-02-27,Logistics,Hardware,Medium,7.3,48
+806,2026-11-23,Production,Access / Login,High,1.0,24
+807,2026-10-02,Logistics,Software bug,Low,18.3,96
+808,2026-02-09,Production,New feature,Medium,23.7,48
+809,2026-05-28,Sales,Hardware,Low,80.6,96
+810,2026-01-22,Logistics,Software bug,Medium,15.7,48
+811,2026-07-04,Finance,Access / Login,Medium,2.0,48
+812,2026-02-19,HR,New feature,High,61.0,24
+813,2026-06-07,Finance,New feature,Medium,13.6,48
+814,2026-12-21,HR,New feature,Medium,9.5,48
+815,2026-06-24,HR,Access / Login,High,2.0,24
+816,2026-04-06,Finance,Hardware,Low,52.8,96
+817,2026-12-09,Production,Access / Login,Medium,13.6,48
+818,2026-02-03,Sales,Software bug,Low,72.9,96
+819,2026-12-08,HR,Access / Login,High,1.3,24
+820,2026-05-21,Finance,Access / Login,Medium,8.2,48
+821,2026-05-03,Production,Software bug,Medium,14.4,48
+822,2026-11-29,Production,New feature,Medium,35.0,48
+823,2026-12-27,Production,Software bug,Medium,10.2,48
+824,2026-11-06,Production,Hardware,Medium,52.7,48
+825,2026-06-08,Logistics,Training,High,1.1,24
+826,2026-07-04,Logistics,New feature,High,1.5,24
+827,2026-06-16,HR,Software bug,High,3.5,24
+828,2026-05-21,HR,Training,Low,10.3,96
+829,2026-01-17,HR,Training,Medium,0.9,48
+830,2026-11-19,Production,Software bug,Low,77.6,96
+831,2026-10-12,Finance,Access / Login,Low,11.5,96
+832,2026-10-23,Sales,Software bug,High,9.7,24
+833,2026-09-16,Production,Software bug,Low,9.2,96
+834,2026-02-15,HR,Software bug,Medium,18.1,48
+835,2026-07-29,Sales,Access / Login,High,1.3,24
+836,2026-06-18,Production,Hardware,High,19.8,24
+837,2026-03-10,Logistics,Software bug,Medium,11.8,48
+838,2026-04-08,Finance,Access / Login,Low,1.3,96
+839,2026-09-22,Finance,Software bug,Low,1.0,96
+840,2026-05-16,Production,Hardware,Medium,7.2,48
+841,2026-11-10,Sales,Hardware,High,23.4,24
+842,2026-11-25,Logistics,Access / Login,Medium,6.9,48
+843,2026-03-25,Production,Software bug,Low,23.8,96
+844,2026-01-23,Production,New feature,Low,136.0,96
+845,2026-08-21,Production,Access / Login,Low,10.9,96
+846,2026-08-30,Sales,Software bug,Low,19.1,96
+847,2026-09-01,Finance,New feature,Medium,164.4,48
+848,2026-05-09,Finance,New feature,Medium,51.6,48
+849,2026-04-09,Logistics,Access / Login,Medium,6.7,48
+850,2026-07-16,HR,Access / Login,Medium,1.4,48
+851,2026-04-20,Logistics,Software bug,Low,36.9,96
+852,2026-02-14,Sales,Access / Login,Low,4.9,96
+853,2026-02-06,Production,Software bug,Medium,39.6,48
+854,2026-09-06,Finance,Training,High,9.3,24
+855,2026-07-01,Sales,Software bug,Low,14.0,96
+856,2026-04-13,Logistics,Software bug,High,7.5,24
+857,2026-12-28,Sales,Training,Medium,25.0,48
+858,2026-08-29,Finance,Training,Medium,2.4,48
+859,2026-08-30,Sales,Hardware,Medium,28.4,48
+860,2026-02-02,Finance,New feature,Medium,87.1,48
+861,2026-04-25,Sales,Software bug,Medium,20.6,48
+862,2026-04-13,Sales,Software bug,High,20.0,24
+863,2026-04-23,Sales,Access / Login,Medium,8.0,48
+864,2026-07-31,Finance,New feature,Medium,22.5,48
+865,2026-02-23,Sales,Access / Login,Medium,7.6,48
+866,2026-03-25,Production,Software bug,High,12.0,24
+867,2026-07-15,Sales,Software bug,Medium,50.1,48
+868,2026-11-28,Logistics,Software bug,Low,48.7,96
+869,2026-10-03,Sales,Training,Medium,1.3,48
+870,2026-08-23,Sales,Training,Medium,5.6,48
+871,2026-04-06,HR,Training,Low,25.3,96
+872,2026-04-17,Sales,Software bug,Medium,22.8,48
+873,2026-09-24,Sales,Training,Low,6.6,96
+874,2026-02-21,Production,Software bug,Low,3.1,96
+875,2026-03-17,Logistics,Access / Login,Medium,3.9,48
+876,2026-01-04,Sales,New feature,Medium,6.4,48
+877,2026-11-03,HR,Software bug,Medium,5.3,48
+878,2026-11-09,Finance,Access / Login,Medium,4.8,48
+879,2026-02-10,Sales,New feature,Medium,176.2,48
+880,2026-12-15,HR,Hardware,Low,6.6,96
+881,2026-11-13,HR,Hardware,Low,120.6,96
+882,2026-06-03,Sales,Software bug,Low,52.9,96
+883,2026-08-15,HR,Access / Login,Low,1.7,96
+884,2026-06-16,Finance,Hardware,High,6.3,24
+885,2026-06-24,Production,Software bug,Medium,5.7,48
+886,2026-05-03,Sales,New feature,Low,222.8,96
+887,2026-06-10,Production,Access / Login,Low,4.4,96
+888,2026-08-23,Logistics,Access / Login,Medium,1.4,48
+889,2026-05-06,HR,Software bug,Medium,56.1,48
+890,2026-11-20,Finance,New feature,Medium,7.3,48
+891,2026-01-07,HR,Software bug,Medium,25.6,48
+892,2026-04-01,Logistics,Hardware,High,17.5,24
+893,2026-05-26,Finance,Training,Medium,14.5,48
+894,2026-02-16,Finance,Access / Login,High,4.0,24
+895,2026-12-02,Logistics,Training,Medium,10.8,48
+896,2026-02-04,Production,Software bug,Low,33.7,96
+897,2026-10-02,Production,Software bug,Medium,0.8,48
+898,2026-09-10,Logistics,Software bug,Medium,21.4,48
+899,2026-08-19,Sales,Training,Low,3.2,96
+900,2026-12-23,HR,Software bug,Low,33.2,96
+901,2026-08-24,Finance,New feature,High,18.6,24
+902,2026-04-26,Finance,Software bug,High,1.9,24
+903,2026-05-23,Finance,Hardware,Medium,29.9,48
+904,2026-12-04,Production,Software bug,Low,30.8,96
+905,2026-03-15,Sales,Training,Low,9.7,96
+906,2026-10-19,Sales,Access / Login,Medium,4.9,48
+907,2026-03-08,Production,Software bug,Low,77.5,96
+908,2026-03-12,Production,Access / Login,Medium,2.8,48
+909,2026-12-06,Finance,Access / Login,Low,1.3,96
+910,2026-07-14,Sales,New feature,Low,271.9,96
+911,2026-04-23,Production,Software bug,Low,40.8,96
+912,2026-05-15,Sales,Software bug,High,25.0,24
+913,2026-07-09,Sales,Software bug,Low,8.0,96
+914,2026-02-26,HR,Access / Login,Medium,3.6,48
+915,2026-09-03,Finance,Software bug,Low,72.3,96
+916,2026-04-08,Production,Access / Login,Low,1.0,96
+917,2026-06-23,Sales,Access / Login,Low,6.2,96
+918,2026-04-21,HR,Access / Login,Medium,4.6,48
+919,2026-09-26,Logistics,Software bug,High,1.2,24
+920,2026-04-19,HR,Software bug,High,1.8,24
+921,2026-08-24,Finance,Software bug,High,18.9,24
+922,2026-06-12,Production,Software bug,Medium,2.6,48
+923,2026-03-03,HR,Training,Low,17.5,96
+924,2026-01-06,Logistics,Access / Login,Low,7.4,96
+925,2026-12-18,Logistics,New feature,Medium,97.6,48
+926,2026-12-07,Production,Training,Medium,9.8,48
+927,2026-06-14,Production,Software bug,High,16.7,24
+928,2026-12-25,Logistics,Training,Medium,3.1,48
+929,2026-08-19,Sales,Access / Login,Medium,1.7,48
+930,2026-04-09,Production,Software bug,High,4.9,24
+931,2026-07-25,Finance,Training,High,0.7,24
+932,2026-04-30,Production,Software bug,High,1.3,24
+933,2026-09-09,Finance,Access / Login,High,3.8,24
+934,2026-08-29,HR,Training,Low,3.7,96
+935,2026-06-14,Finance,Software bug,High,0.9,24
+936,2026-01-12,Finance,Access / Login,Medium,4.7,48
+937,2026-03-21,Production,Software bug,High,11.7,24
+938,2026-10-08,Finance,Training,Medium,12.9,48
+939,2026-05-21,Finance,Software bug,Medium,65.0,48
+940,2026-03-11,Sales,New feature,High,38.1,24
+941,2026-02-11,HR,Software bug,Medium,18.1,48
+942,2026-10-19,Finance,Hardware,Low,46.0,96
+943,2026-12-31,Sales,New feature,Low,53.3,96
+944,2026-01-09,Sales,Access / Login,High,7.5,24
+945,2026-03-12,Logistics,Software bug,High,7.0,24
+946,2026-12-06,Logistics,Access / Login,Low,7.9,96
+947,2026-09-13,Logistics,Training,Medium,11.2,48
+948,2026-09-25,Finance,Training,Low,46.4,96
+949,2026-05-10,Finance,Access / Login,Medium,4.7,48
+950,2026-11-26,Production,New feature,High,12.2,24
+951,2026-02-07,Sales,New feature,Low,122.2,96
+952,2026-12-11,Sales,Training,Medium,4.5,48
+953,2026-12-30,Finance,Access / Login,Low,22.4,96
+954,2026-04-30,Sales,Access / Login,Low,27.3,96
+955,2026-07-29,Finance,New feature,Low,52.2,96
+956,2026-12-29,HR,New feature,Low,45.4,96
+957,2026-04-24,Production,Hardware,Low,43.4,96
+958,2026-07-27,Sales,Software bug,Medium,19.6,48
+959,2026-06-20,Production,Access / Login,Medium,4.8,48
+960,2026-06-11,HR,Access / Login,Medium,1.5,48
+961,2026-03-24,Sales,Training,Medium,5.5,48
+962,2026-10-09,Finance,New feature,Medium,74.5,48
+963,2026-04-11,Production,Hardware,High,8.8,24
+964,2026-02-03,Logistics,Training,Low,13.4,96
+965,2026-11-01,Logistics,Software bug,High,9.7,24
+966,2026-01-03,Sales,Software bug,Low,51.3,96
+967,2026-04-28,Finance,Training,Low,3.2,96
+968,2026-02-15,Finance,Software bug,Low,98.6,96
+969,2026-06-28,HR,Access / Login,Low,3.2,96
+970,2026-06-20,Sales,Hardware,High,1.5,24
+971,2026-02-02,Production,Software bug,Low,27.9,96
+972,2026-06-18,HR,Software bug,High,5.5,24
+973,2026-10-14,Finance,Software bug,Medium,33.2,48
+974,2026-06-01,Finance,New feature,Medium,91.4,48
+975,2026-08-30,Logistics,Access / Login,Low,1.2,96
+976,2026-08-20,Finance,Software bug,Medium,33.1,48
+977,2026-08-30,Finance,Training,High,5.5,24
+978,2026-04-21,HR,Software bug,High,1.9,24
+979,2026-08-05,Production,Software bug,Low,21.2,96
+980,2026-01-13,Production,Hardware,Low,11.0,96
+981,2026-08-21,Finance,Software bug,Medium,19.6,48
+982,2026-12-06,Finance,Software bug,Low,64.6,96
+983,2026-06-23,Production,Software bug,Low,49.6,96
+984,2026-06-06,Logistics,Access / Login,Medium,0.8,48
+985,2026-06-16,Finance,Access / Login,Low,5.5,96
+986,2026-05-06,Finance,Software bug,Medium,12.9,48
+987,2026-09-24,HR,Access / Login,Medium,10.7,48
+988,2026-02-24,Logistics,Access / Login,Medium,5.9,48
+989,2026-05-10,Logistics,Access / Login,Medium,8.6,48
+990,2026-09-02,HR,Software bug,Low,78.4,96
+991,2026-08-17,Production,Hardware,Low,64.0,96
+992,2026-08-22,Production,Training,Low,1.8,96
+993,2026-10-13,HR,Software bug,High,2.2,24
+994,2026-12-03,Production,Training,Low,1.5,96
+995,2026-07-21,Sales,Access / Login,Low,8.9,96
+996,2026-12-10,Sales,Software bug,High,2.2,24
+997,2026-09-30,HR,Hardware,Low,39.4,96
+998,2026-08-07,Production,Software bug,Low,35.0,96
+999,2026-10-10,Production,Software bug,Low,4.0,96
+1000,2026-07-17,Finance,New feature,High,28.2,24
+1001,2026-08-27,Finance,Training,Low,7.5,96
+1002,2026-04-10,HR,Hardware,Low,104.3,96
+1003,2026-06-23,Sales,Software bug,High,19.9,24
+1004,2026-12-23,Logistics,Software bug,Medium,3.7,48
+1005,2026-06-24,HR,Access / Login,Low,8.5,96
+1006,2026-04-29,Sales,Software bug,Low,24.5,96
+1007,2026-01-21,Production,Hardware,Low,97.0,96
+1008,2026-05-17,Production,Software bug,Low,84.2,96
+1009,2026-07-13,Finance,Access / Login,Low,2.8,96
+1010,2026-11-22,Logistics,Software bug,Medium,29.9,48
+1011,2026-11-26,Finance,Hardware,Low,69.0,96
+1012,2026-05-10,Production,Hardware,High,13.1,24
+1013,2026-03-10,Production,Access / Login,High,1.3,24
+1014,2026-03-30,Finance,Training,Low,26.9,96
+1015,2026-12-13,Sales,New feature,High,34.3,24
+1016,2026-08-22,HR,Hardware,High,53.1,24
+1017,2026-04-20,Production,Hardware,Medium,39.7,48
+1018,2026-06-17,Sales,Software bug,Low,61.5,96
+1019,2026-02-04,Sales,Software bug,Low,19.8,96
+1020,2026-07-25,HR,Software bug,Medium,8.0,48
+1021,2026-11-20,Logistics,New feature,Low,220.3,96
+1022,2026-06-09,Production,Access / Login,High,4.5,24
+1023,2026-10-28,Logistics,Training,Low,86.0,96
+1024,2026-01-07,Finance,Software bug,Medium,43.0,48
+1025,2026-07-05,Sales,Software bug,Low,74.0,96
+1026,2026-08-25,HR,Training,Medium,9.4,48
+1027,2026-02-17,Production,Software bug,Low,6.2,96
+1028,2026-07-02,Logistics,New feature,Medium,8.2,48
+1029,2026-08-10,Sales,Hardware,Low,7.7,96
+1030,2026-06-04,Logistics,New feature,Low,482.6,96
+1031,2026-10-07,Sales,Hardware,Low,59.1,96
+1032,2026-07-13,Logistics,Training,Low,142.3,96
+1033,2026-01-09,Logistics,New feature,Low,243.4,96
+1034,2026-10-19,Sales,New feature,Low,45.8,96
+1035,2026-09-15,Finance,Software bug,Low,53.8,96
+1036,2026-10-14,Finance,Access / Login,High,1.2,24
+1037,2026-08-06,Production,Training,High,1.4,24
+1038,2026-04-21,HR,Training,Low,10.6,96
+1039,2026-06-24,Finance,Software bug,Medium,47.2,48
+1040,2026-05-11,Finance,Hardware,Low,11.6,96
+1041,2026-04-14,Sales,Software bug,Low,105.0,96
+1042,2026-12-30,HR,Hardware,Medium,7.8,48
+1043,2026-01-01,Sales,New feature,Low,59.4,96
+1044,2026-10-14,Finance,New feature,High,49.4,24
+1045,2026-04-21,Production,Access / Login,Low,42.8,96
+1046,2026-04-12,HR,Access / Login,Medium,1.8,48
+1047,2026-06-08,Finance,Access / Login,Medium,1.4,48
+1048,2026-10-29,Logistics,Access / Login,Low,3.2,96
+1049,2026-08-14,Logistics,Software bug,Medium,29.8,48
+1050,2026-08-30,HR,Access / Login,High,2.7,24
+1051,2026-03-28,Production,Training,Low,4.2,96
+1052,2026-07-26,HR,Hardware,High,2.4,24
+1053,2026-07-20,HR,Access / Login,Medium,5.7,48
+1054,2026-01-04,HR,New feature,Medium,3.6,48
+1055,2026-12-14,HR,Access / Login,Medium,3.1,48
+1056,2026-12-01,Sales,Training,Low,15.7,96
+1057,2026-07-07,HR,New feature,Low,114.7,96
+1058,2026-12-13,Finance,Hardware,Medium,7.9,48
+1059,2026-04-04,Finance,Access / Login,Medium,2.2,48
+1060,2026-01-14,HR,New feature,High,41.9,24
+1061,2026-09-24,Production,Access / Login,Low,16.3,96
+1062,2026-06-16,HR,Access / Login,Medium,5.6,48
+1063,2026-11-09,Production,Software bug,Low,26.8,96
+1064,2026-02-04,Logistics,Software bug,High,5.9,24
+1065,2026-05-28,Finance,Software bug,High,21.2,24
+1066,2026-02-08,Sales,New feature,Low,22.1,96
+1067,2026-06-09,Sales,Hardware,Low,11.4,96
+1068,2026-02-24,Logistics,Access / Login,Low,21.1,96
+1069,2026-03-18,Finance,Training,High,3.9,24
+1070,2026-07-17,Finance,Software bug,Medium,11.5,48
+1071,2026-01-20,Finance,Training,High,1.0,24
+1072,2026-12-29,Finance,Software bug,Low,33.7,96
+1073,2026-04-03,Production,Software bug,Low,6.7,96
+1074,2026-07-04,HR,Training,High,1.3,24
+1075,2026-08-17,Sales,Access / Login,Medium,1.8,48
+1076,2026-03-31,Finance,New feature,Medium,13.5,48
+1077,2026-12-02,Logistics,Hardware,Medium,2.3,48
+1078,2026-08-14,Logistics,Training,High,5.3,24
+1079,2026-01-12,Production,Software bug,Medium,18.9,48
+1080,2026-03-17,Logistics,Training,Medium,20.1,48
+1081,2026-12-19,Sales,Access / Login,Medium,2.9,48
+1082,2026-12-26,Sales,Access / Login,High,2.7,24
+1083,2026-12-28,Logistics,New feature,Low,112.0,96
+1084,2026-06-20,Logistics,Access / Login,Medium,16.6,48
+1085,2026-06-11,Finance,New feature,Medium,162.8,48
+1086,2026-12-07,Sales,Software bug,High,19.1,24
+1087,2026-06-12,Logistics,New feature,Medium,74.6,48
+1088,2026-03-23,Logistics,Software bug,Medium,17.5,48
+1089,2026-02-12,Sales,Access / Login,Low,5.2,96
+1090,2026-10-21,Production,Software bug,Medium,11.2,48
+1091,2026-01-03,Finance,Training,Medium,1.4,48
+1092,2026-02-28,HR,Software bug,Low,26.6,96
+1093,2026-05-12,HR,Access / Login,Medium,0.9,48
+1094,2026-09-10,Production,Training,Low,25.7,96
+1095,2026-05-23,Finance,Software bug,Medium,31.0,48
+1096,2026-09-27,Logistics,New feature,High,24.5,24
+1097,2026-05-23,Production,Training,Medium,6.6,48
+1098,2026-08-31,Sales,Access / Login,High,10.0,24
+1099,2026-12-14,Logistics,Hardware,Low,15.2,96
+1100,2026-03-09,HR,New feature,Medium,31.7,48
+1101,2026-09-17,HR,New feature,Low,3.9,96
+1102,2026-01-18,Logistics,Software bug,Low,7.3,96
+1103,2026-05-29,Logistics,Access / Login,Medium,2.6,48
+1104,2026-03-03,Logistics,Software bug,Low,29.5,96
+1105,2026-04-25,Finance,Software bug,Low,18.5,96
+1106,2026-04-24,Logistics,Software bug,High,2.6,24
+1107,2026-02-02,Logistics,Access / Login,High,3.5,24
+1108,2026-04-19,HR,Training,High,1.1,24
+1109,2026-07-16,HR,Hardware,Medium,8.4,48
+1110,2026-04-11,Finance,Access / Login,Medium,13.3,48
+1111,2026-06-12,Finance,Access / Login,Low,4.1,96
+1112,2026-08-29,Production,New feature,High,29.9,24
+1113,2026-09-12,Logistics,Training,Low,20.6,96
+1114,2026-02-18,Sales,Access / Login,Low,3.7,96
+1115,2026-10-26,Production,New feature,Low,34.0,96
+1116,2026-06-10,Production,Access / Login,Medium,7.9,48
+1117,2026-05-26,Production,Software bug,Low,17.5,96
+1118,2026-12-17,HR,Training,High,7.6,24
+1119,2026-10-06,Finance,New feature,Medium,229.0,48
+1120,2026-06-03,Finance,Access / Login,Medium,2.2,48
+1121,2026-08-04,Logistics,Hardware,Medium,0.8,48
+1122,2026-12-06,Finance,Software bug,Medium,3.0,48
+1123,2026-02-21,Logistics,Training,Medium,48.9,48
+1124,2026-01-26,Sales,Hardware,Low,155.3,96
+1125,2026-10-19,Logistics,New feature,Low,119.6,96
+1126,2026-10-29,Finance,Access / Login,High,2.8,24
+1127,2026-04-02,Finance,Software bug,Low,66.8,96
+1128,2026-05-17,Logistics,Software bug,High,11.1,24
+1129,2026-07-16,Sales,New feature,Medium,37.9,48
+1130,2026-08-06,Production,Software bug,High,1.9,24
+1131,2026-12-05,Sales,Access / Login,Medium,0.6,48
+1132,2026-11-16,HR,New feature,High,33.2,24
+1133,2026-10-10,Production,Software bug,Medium,3.4,48
+1134,2026-03-22,Sales,Software bug,Low,5.1,96
+1135,2026-03-23,Logistics,Training,High,2.7,24
+1136,2026-07-31,Sales,Training,Medium,6.7,48
+1137,2026-03-13,Sales,Hardware,Low,11.8,96
+1138,2026-05-04,HR,Software bug,High,18.3,24
+1139,2026-09-01,Finance,Training,Medium,15.0,48
+1140,2026-01-26,Logistics,New feature,High,26.5,24
+1141,2026-04-03,Production,Software bug,Low,6.7,96
+1142,2026-02-15,Sales,Software bug,Low,12.1,96
+1143,2026-09-20,HR,Access / Login,Low,11.1,96
+1144,2026-06-06,Sales,Software bug,Low,16.3,96
+1145,2026-03-26,HR,Hardware,Medium,27.0,48
+1146,2026-11-28,Sales,Software bug,High,16.8,24
+1147,2026-01-25,Finance,Software bug,Low,3.5,96
+1148,2026-12-09,Production,Access / Login,Low,2.1,96
+1149,2026-08-28,Finance,Training,Low,0.6,96
+1150,2026-07-28,Production,Training,Low,1.8,96
+1151,2026-05-17,Production,New feature,Low,109.7,96
+1152,2026-12-19,Sales,Software bug,Medium,37.7,48
+1153,2026-10-06,Production,Software bug,Low,6.5,96
+1154,2026-09-15,Production,New feature,Low,115.5,96
+1155,2026-09-11,HR,Software bug,Medium,17.0,48
+1156,2026-08-31,Sales,Software bug,High,2.1,24
+1157,2026-12-18,Finance,Access / Login,Low,0.7,96
+1158,2026-01-24,Sales,Training,High,9.8,24
+1159,2026-01-28,Production,Software bug,Low,7.5,96
+1160,2026-07-07,Production,Access / Login,Medium,3.1,48
+1161,2026-04-02,Sales,Software bug,Medium,0.6,48
+1162,2026-05-01,Finance,Access / Login,Medium,5.6,48
+1163,2026-03-01,HR,Training,Low,2.2,96
+1164,2026-03-20,Production,Software bug,Low,1.7,96
+1165,2026-10-30,Logistics,Software bug,Low,11.2,96
+1166,2026-11-26,Logistics,New feature,Medium,111.2,48
+1167,2026-04-15,Production,Access / Login,Low,5.1,96
+1168,2026-10-14,Finance,Software bug,Low,25.3,96
+1169,2026-03-07,HR,Training,Medium,7.5,48
+1170,2026-01-23,Production,Access / Login,Medium,4.3,48
+1171,2026-08-17,Logistics,Software bug,Medium,30.9,48
+1172,2026-09-19,Logistics,Access / Login,Medium,4.4,48
+1173,2026-12-29,Production,Software bug,Medium,1.1,48
+1174,2026-04-20,Production,Access / Login,Medium,7.0,48
+1175,2026-02-14,Finance,Hardware,Medium,42.7,48
+1176,2026-08-10,Production,New feature,High,46.4,24
+1177,2026-05-20,Production,Training,Medium,8.4,48
+1178,2026-11-08,Production,Access / Login,Low,5.7,96
+1179,2026-06-22,Finance,Hardware,Low,27.3,96
+1180,2026-05-19,Sales,Access / Login,Low,16.4,96
+1181,2026-08-04,HR,Hardware,High,36.9,24
+1182,2026-03-20,Finance,Software bug,Low,102.9,96
+1183,2026-02-01,Finance,Hardware,Low,107.7,96
+1184,2026-01-28,Finance,Access / Login,High,2.2,24
+1185,2026-09-18,Production,Software bug,Medium,3.0,48
+1186,2026-11-01,Sales,Access / Login,Low,31.7,96
+1187,2026-01-06,Sales,Access / Login,Low,9.8,96
+1188,2026-12-14,Finance,Hardware,Low,2.0,96
+1189,2026-10-21,Production,Software bug,Medium,19.4,48
+1190,2026-05-04,Logistics,Software bug,Medium,5.8,48
+1191,2026-03-04,Production,Hardware,High,1.2,24
+1192,2026-02-16,Sales,Access / Login,High,2.6,24
+1193,2026-08-02,Sales,Software bug,Medium,49.8,48
+1194,2026-07-24,HR,New feature,Low,28.2,96
+1195,2026-07-13,Logistics,Software bug,Medium,20.6,48
+1196,2026-05-18,HR,Hardware,High,11.9,24
+1197,2026-12-06,Finance,Access / Login,Low,3.8,96
+1198,2026-11-03,Logistics,Training,Low,26.3,96
+1199,2026-02-23,HR,New feature,Low,389.5,96
+1200,2026-06-09,Finance,New feature,High,27.3,24
